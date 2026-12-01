@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-27T21:41:22.254476+00:00",
-  "total_score": 3,
+  "updated_at": "2026-12-01T03:17:12.705265+00:00",
+  "total_score": 2,
   "status": {
-    "color": "red",
-    "label": "高度警戒",
-    "desc": "多項恐慌指標同時觸發，留意風險"
+    "color": "yellow",
+    "label": "注意前方",
+    "desc": "恐慌指標開始累積，留意加碼機會"
   },
   "indicators": {
     "vix": {
-      "value": 23.81,
+      "value": 21.96,
       "score": 0,
       "threshold": ">30 +1分 / >40 +2分",
       "info": {
@@ -16,15 +16,15 @@
       }
     },
     "cnn_fear_greed": {
-      "value": 24.8857142857143,
-      "score": 2,
+      "value": 29.0857142857143,
+      "score": 1,
       "threshold": "<35 +1分 / <25 +2分",
       "info": {
-        "rating": "extreme fear",
-        "previous_close": 15.5967450271248,
-        "previous_1_week": 18.5873840445269,
-        "previous_1_month": 32.8857142857143,
-        "previous_1_year": 17.657142857142862,
+        "rating": "fear",
+        "previous_close": 24.8857142857143,
+        "previous_1_week": 14.8805860805861,
+        "previous_1_month": 26.3193277310924,
+        "previous_1_year": 21.771428571428572,
         "source": "cnn_dataviz_api"
       }
     },
