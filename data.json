@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:13:29.644620+00:00",
+  "updated_at": "2026-12-12T06:12:01.639033+00:00",
   "total_score": 2,
   "status": {
     "color": "yellow",
@@ -8,7 +8,7 @@
   },
   "indicators": {
     "vix": {
-      "value": 26.23,
+      "value": 23.25,
       "score": 0,
       "threshold": ">30 +1分 / >40 +2分",
       "info": {
@@ -16,7 +16,7 @@
       }
     },
     "cnn_fear_greed": {
-      "value": 24.0857142857143,
+      "value": 24.4571428571429,
       "score": 2,
       "threshold": "<35 +1分 / <25 +2分",
       "info": {
