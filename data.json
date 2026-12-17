@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T21:26:00.880186+00:00",
-  "total_score": 2,
+  "updated_at": "2026-12-17T18:06:03.559707+00:00",
+  "total_score": 1,
   "status": {
-    "color": "yellow",
-    "label": "注意前方",
-    "desc": "恐慌指標開始累積，留意加碼機會"
+    "color": "green",
+    "label": "市場平靜",
+    "desc": "目前未見明顯恐慌訊號"
   },
   "indicators": {
     "vix": {
-      "value": 23.67,
+      "value": 20.57,
       "score": 0,
       "threshold": ">30 +1分 / >40 +2分",
       "info": {
@@ -16,26 +16,26 @@
       }
     },
     "cnn_fear_greed": {
-      "value": 22.5714285714286,
-      "score": 2,
+      "value": 32.0571428571429,
+      "score": 1,
       "threshold": "<35 +1分 / <25 +2分",
       "info": {
-        "rating": "extreme fear",
-        "previous_close": 22.0857142857143,
-        "previous_1_week": 27.9142857142857,
-        "previous_1_month": 31.0673189823875,
-        "previous_1_year": 46.4,
+        "rating": "fear",
+        "previous_close": 22.5714285714286,
+        "previous_1_week": 24.4857142857143,
+        "previous_1_month": 25.9505791505792,
+        "previous_1_year": 37.68571428571429,
         "source": "cnn_dataviz_api"
       }
     },
     "aaii_bearish": {
-      "value": 35.8,
+      "value": 40.2,
       "score": 0,
       "threshold": ">45% +1分",
       "info": {
-        "bullish": 41.5,
-        "neutral": 22.6,
-        "bearish": 35.8,
+        "bullish": 39.2,
+        "neutral": 20.6,
+        "bearish": 40.2,
         "source": "aaii_org_scrape"
       }
     },
