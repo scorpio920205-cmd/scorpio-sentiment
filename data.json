@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:06:03.559707+00:00",
-  "total_score": 1,
+  "updated_at": "2026-12-18T17:54:54.157035+00:00",
+  "total_score": 0,
   "status": {
     "color": "green",
     "label": "市場平靜",
@@ -8,7 +8,7 @@
   },
   "indicators": {
     "vix": {
-      "value": 20.57,
+      "value": 17.95,
       "score": 0,
       "threshold": ">30 +1分 / >40 +2分",
       "info": {
@@ -16,15 +16,15 @@
       }
     },
     "cnn_fear_greed": {
-      "value": 32.0571428571429,
-      "score": 1,
+      "value": 40.6285714285714,
+      "score": 0,
       "threshold": "<35 +1分 / <25 +2分",
       "info": {
         "rating": "fear",
-        "previous_close": 22.5714285714286,
-        "previous_1_week": 24.4857142857143,
-        "previous_1_month": 25.9505791505792,
-        "previous_1_year": 37.68571428571429,
+        "previous_close": 32.0285714285714,
+        "previous_1_week": 27.8,
+        "previous_1_month": 29.8857142857143,
+        "previous_1_year": 42.371428571428574,
         "source": "cnn_dataviz_api"
       }
     },
