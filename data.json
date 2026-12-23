@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:41:22.774752+00:00",
+  "updated_at": "2026-12-23T19:22:25.701413+00:00",
   "total_score": 0,
   "status": {
     "color": "green",
@@ -8,7 +8,7 @@
   },
   "indicators": {
     "vix": {
-      "value": 17.45,
+      "value": 15.84,
       "score": 0,
       "threshold": ">30 +1分 / >40 +2分",
       "info": {
@@ -16,15 +16,15 @@
       }
     },
     "cnn_fear_greed": {
-      "value": 43.4285714285714,
+      "value": 50.6857142857143,
       "score": 0,
       "threshold": "<35 +1分 / <25 +2分",
       "info": {
-        "rating": "fear",
-        "previous_close": 40.1428571428571,
-        "previous_1_week": 24.0285714285714,
-        "previous_1_month": 18.5873840445269,
-        "previous_1_year": 54.88571428571429,
+        "rating": "neutral",
+        "previous_close": 44.1142857142857,
+        "previous_1_week": 28.2,
+        "previous_1_month": 14.8805860805861,
+        "previous_1_year": 58.57142857142857,
         "source": "cnn_dataviz_api"
       }
     },
